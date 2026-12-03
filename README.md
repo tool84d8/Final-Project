@@ -1,4 +1,4 @@
-# MIS310Project
+# Final Project
 
 Project Overview
 
